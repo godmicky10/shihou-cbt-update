@@ -1,11 +1,17 @@
+
 {
   "schemaVersion": 1,
   "version": "1.1.3",
-  "platforms": ["mac-arm64"],
-  "notes": "Mac版の更新機能を改善しました。Google Driveから最新版を直接取得できるようになりました。",
+  "platforms": ["mac-arm64", "win-x64"],
+  "notes": "Mac版・Windows版の更新機能を改善しました。Google Driveから最新版を直接取得できるようになりました。",
   "macAsset": {
     "fileId": "1h20xRYkoOnZ_-RmVPXh4FArAicnn47sE",
     "sha256": "2079246b2e0fe1fce60598d25c5d4f879821bb37cf5b394a01c9db217e2ec8d7",
     "size": 154670519
+  },
+  "winAsset": {
+    "fileId": "15Yda-BV8Epy5AIk_X9kPF8q7Ls-dF6nm",
+    "sha256": "b75f13c3e1ad3b4f75f8d009e29a748a029c16f4bb025741a6adbc39933d8d8a",
+    "size": 137484298
   }
 }
