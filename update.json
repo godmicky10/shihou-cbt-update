@@ -1,6 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.2",
-  "platforms": ["mac-arm64", "win-x64"],
-  "notes": "予備試験タブの追加、表示切替、進捗集計の改善、Word答案の読み込み改善、令和1年の不具合修正を行いました。"
+  "version": "1.1.3",
+  "platforms": ["mac-arm64"],
+  "notes": "Mac版の更新機能を改善しました。Google Driveから最新版を直接取得できるようになりました。",
+  "macAsset": {
+    "fileId": "1h20xRYkoOnZ_-RmVPXh4FArAicnn47sE",
+    "sha256": "2079246b2e0fe1fce60598d25c5d4f879821bb37cf5b394a01c9db217e2ec8d7",
+    "size": 154670519
+  }
 }
